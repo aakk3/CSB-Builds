@@ -1,0 +1,832 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:02.883
+Welcome
+
+00:00:02.933 --> 00:00:13.750
+Welcome. This video teaches you how to run your restaurants with the CSB ERP and point of sale system, from the very first setup to closing the day.
+
+00:00:13.800 --> 00:00:21.050
+It covers every screen and every button. It is long, so use the chapter list to jump straight to the part you need.
+
+00:00:21.100 --> 00:00:31.750
+It runs as a website. All the devices of a restaurant, the registers, the kitchen screen and the office computer, share the same data, kept safely on a server.
+
+00:00:31.800 --> 00:00:41.650
+Every restaurant has four kinds of users: the owner, branch managers, cashiers, and kitchen staff. Each person only sees what their job needs.
+
+00:00:41.700 --> 00:00:51.150
+Above them is the software vendor, csb-builds, who creates each restaurant, manages its license, and helps when something goes wrong.
+
+00:00:51.200 --> 00:01:07.417
+We will start with signing in, then set everything up as the owner. Then we will work through a full day in a store: opening, selling, the kitchen, waste, the End of Day count, and the profit report. The last chapters cover the license and the vendor's tools.
+
+00:01:07.467 --> 00:01:11.183
+Chapter 1. Signing in.
+
+00:01:11.233 --> 00:01:20.517
+Open the website. The first screen asks for an e-mail and a password. This is a login for a device or a person, not for a cashier.
+
+00:01:20.567 --> 00:01:30.117
+The owner has a login. Each store device, like a register or the kitchen screen, is signed in once with a store login that the owner creates.
+
+00:01:30.167 --> 00:01:38.217
+If you were invited but have no password yet, press Create a login and use exactly the e-mail address that was invited.
+
+00:01:38.267 --> 00:01:46.050
+After that, the device shows the PIN pad. This is where staff sign in, all day long, with their own four-digit PIN.
+
+00:01:46.100 --> 00:01:51.883
+PINs are checked on the server. The PIN codes themselves are never stored on the device.
+
+00:01:51.933 --> 00:02:03.217
+At the bottom you can see which login this device uses and which restaurant it belongs to. Sign out of this device is only needed if the device moves to another place.
+
+00:02:03.267 --> 00:02:13.150
+At the top right, a small green dot says Saved. Every change is sent to the server within a second, and all other devices see it within a few seconds.
+
+00:02:13.200 --> 00:02:20.517
+If the internet drops, the register keeps working. The dot turns red and says how many changes are waiting.
+
+00:02:20.567 --> 00:02:31.317
+When the connection comes back, the waiting changes are sent by themselves. Do not close the page while changes are waiting. Signing in with a PIN needs the internet.
+
+00:02:31.367 --> 00:02:35.417
+Chapter 2. First-time setup.
+
+00:02:35.467 --> 00:02:42.083
+A new restaurant starts with the vendor. The vendor creates it and invites the owner's e-mail address.
+
+00:02:42.133 --> 00:02:48.217
+The owner opens the website, presses Create a login, and types that e-mail and a password.
+
+00:02:48.267 --> 00:02:56.350
+The first time the owner signs in, the setup screen appears. Nothing exists yet: no stores, no staff and no menu.
+
+00:02:56.400 --> 00:03:03.250
+The business name, the currency and the VAT rate are already set by the vendor, as part of the license.
+
+00:03:03.300 --> 00:03:10.383
+Type the owner's name. The owner is the only person who can change settings, staff accounts and permissions.
+
+00:03:10.433 --> 00:03:17.883
+Choose a four-digit PIN for the owner and type it twice. Easy PINs like one, two, three, four are refused.
+
+00:03:17.933 --> 00:03:24.983
+Write this PIN down and keep it somewhere safe. If the owner ever forgets it, only the vendor can set a new one.
+
+00:03:25.033 --> 00:03:30.983
+Enter the code and the name of your first store, for example 4012, Drive-Thru.
+
+00:03:31.033 --> 00:03:40.683
+Tick this box to load a ready-made burger menu: twelve items with recipes, and twenty-eight ingredients. You can change or delete them later.
+
+00:03:40.733 --> 00:03:45.883
+Leave it empty if you want to start completely from nothing and build your own menu.
+
+00:03:45.933 --> 00:03:51.883
+Here the form is filled in. Press Create and sign in. Everything is saved on the server.
+
+00:03:51.933 --> 00:03:57.950
+You are now signed in as the owner. The row at the top shows the tabs you are allowed to use.
+
+00:03:58.000 --> 00:04:06.283
+On the right is the branch selector. Only the owner can switch between stores, or choose All Branches to see the whole group together.
+
+00:04:06.333 --> 00:04:14.450
+Next to it are your name and role, and the Switch user button. It signs you out so the next person can sign in with their own PIN.
+
+00:04:14.500 --> 00:04:21.583
+Under the tabs is the clock bar. Every person clocks in here when they start work, and clocks out when they leave.
+
+00:04:21.633 --> 00:04:25.550
+Chapter 3. Business settings.
+
+00:04:25.600 --> 00:04:29.450
+Open the Settings tab. As the owner, you see all of it.
+
+00:04:29.500 --> 00:04:43.283
+Business and tax shows the business name, the VAT rate and the currency. They are grey, because the vendor sets them with your license. You fill in your VAT registration number, which is printed on receipts.
+
+00:04:43.333 --> 00:04:51.850
+Fees are royalty, advertising fund and rent, each as a percentage of net sales. They feed the profit and loss report.
+
+00:04:51.900 --> 00:05:02.617
+Under Labor, choose where labor cost comes from: real clocked hours times each person's rate, or a fixed percentage of sales. Real hours are more accurate.
+
+00:05:02.667 --> 00:05:09.583
+The labor target sets when labor turns amber in the reports. Five points above the target it turns red.
+
+00:05:09.633 --> 00:05:18.783
+Controls hold three limits: the stock variance limit, the waste alert limit, and how many hours before expiry a batch turns amber.
+
+00:05:18.833 --> 00:05:25.983
+Press Save settings after any change. Every change is recorded in the audit log with your name and the time.
+
+00:05:26.033 --> 00:05:29.750
+Chapter 4. Branches.
+
+00:05:29.800 --> 00:05:32.317
+The Branches card lists your stores.
+
+00:05:32.367 --> 00:05:40.650
+To add a store, type a short code and a name, then press Add branch. Here we have added store 4015 in the mall.
+
+00:05:40.700 --> 00:05:47.850
+A new store starts with zero stock. Its par levels are copied from the first store, so you have a starting point.
+
+00:05:47.900 --> 00:05:56.950
+Your license sets how many stores you can have. If you reach the limit, adding a store is refused, and you ask the vendor to upgrade the plan.
+
+00:05:57.000 --> 00:06:05.450
+To rename a store or change its code, type in these boxes. The change is saved and logged as soon as you leave the box.
+
+00:06:05.500 --> 00:06:15.383
+Deactivate closes a store. Its history is kept, but its staff can no longer sign in. Stores are never deleted, so the records stay complete.
+
+00:06:15.433 --> 00:06:19.917
+Chapter 5. Staff accounts and PINs.
+
+00:06:19.967 --> 00:06:26.483
+Further down Settings is User accounts. Press Add user to create a sign-in for an employee.
+
+00:06:26.533 --> 00:06:28.517
+Type the person's name.
+
+00:06:28.567 --> 00:06:32.883
+Choose the role: branch manager, cashier, kitchen, or admin.
+
+00:06:32.933 --> 00:06:40.850
+Choose their store. Managers, cashiers and kitchen staff belong to exactly one store and can never see another one.
+
+00:06:40.900 --> 00:06:48.683
+Enter their hourly rate in riyals. The time clock multiplies the hours worked by this rate to work out labor cost.
+
+00:06:48.733 --> 00:06:57.350
+Give them a four-digit PIN. Every PIN must be different. The server checks it, and refuses a PIN that already belongs to someone.
+
+00:06:57.400 --> 00:07:07.517
+PINs are stored scrambled on the server, so nobody can read them later, not even the owner. If someone forgets their PIN, the owner sets a new one here.
+
+00:07:07.567 --> 00:07:14.250
+Below that are this person's own limits. Leave a box empty to use the normal limit for their role.
+
+00:07:14.300 --> 00:07:24.117
+For example, Sara is a senior cashier, so she gets a fifteen percent discount limit. A trainee could get zero, so every discount needs a manager.
+
+00:07:24.167 --> 00:07:31.483
+If you set a cashier above fifteen percent, the system warns you first, because that is above the normal guidance.
+
+00:07:31.533 --> 00:07:38.483
+Further down, you can allow or deny single permissions for this one person, without changing the whole role.
+
+00:07:38.533 --> 00:07:48.350
+Lines marked hard boundary can never be given to that role, not even to one person. For a cashier, that includes stock, costs and timecards.
+
+00:07:48.400 --> 00:07:54.083
+Press Save. Every personal limit or permission you set is recorded in the audit log.
+
+00:07:54.133 --> 00:08:00.783
+Here is the finished staff list for both stores: each person's role, store, hourly rate and limits.
+
+00:08:00.833 --> 00:08:10.083
+Personal limits and permissions are shown as tags, so you can check them at a glance. Sara has fifteen percent, Ali the trainee has zero.
+
+00:08:10.133 --> 00:08:19.983
+To change someone, press Edit. To stop someone signing in, untick Active. They are signed out on every device, and their history stays in the system.
+
+00:08:20.033 --> 00:08:26.583
+At the bottom of Settings is Logins. These are the e-mail logins of your store devices and owners.
+
+00:08:26.633 --> 00:08:34.383
+To set up a new register or kitchen screen, type an e-mail address for it, choose Store device, and press Add login.
+
+00:08:34.433 --> 00:08:42.617
+Then, on that device, open the website and create the login with that e-mail. From then on, staff only use their PINs there.
+
+00:08:42.667 --> 00:08:49.583
+Remove a login if a device is lost or replaced. That device can no longer open your restaurant.
+
+00:08:49.633 --> 00:08:54.617
+Chapter 6. Permissions and policy profiles.
+
+00:08:54.667 --> 00:09:00.417
+Next is Role and account permissions. This decides exactly what each role may do.
+
+00:09:00.467 --> 00:09:06.883
+At the top are three policy profiles. Each one changes a small group of settings with one click.
+
+00:09:06.933 --> 00:09:18.817
+Strict Launch is for a new store or new staff. Every cashier discount needs a manager, orders are capped at three hundred riyals, and selling out-of-stock items needs a manager.
+
+00:09:18.867 --> 00:09:31.317
+Standard is the normal mode. Cashiers can give up to ten percent and ring orders up to five hundred riyals. Out-of-stock items can be sold, and the gap is found at the End of Day count.
+
+00:09:31.367 --> 00:09:41.950
+Peak Rush is for the busy lunch and dinner hours. Cashiers can give fifteen percent and ring orders up to one thousand riyals. Refunds still need a manager.
+
+00:09:42.000 --> 00:09:50.483
+Press Apply on a profile. You see the exact list of changes before anything happens, and the switch is recorded in the audit log.
+
+00:09:50.533 --> 00:09:58.150
+A profile only changes the items on its card. Everything else, and each person's own limits, stay as they are.
+
+00:09:58.200 --> 00:10:07.117
+Below the profiles is the permission table. Each row is one action, and each column is a role. Tick a box to allow that action.
+
+00:10:07.167 --> 00:10:12.750
+The rows are grouped: sales, inventory and batches, menu, labor, and finance.
+
+00:10:12.800 --> 00:10:21.950
+A lock means a hard boundary. Cashiers can never see stock or costs. Kitchen staff can never use the register or see any money.
+
+00:10:22.000 --> 00:10:35.017
+Every action is also checked at the moment someone tries it, on the device and again on the server. If a button is hidden and someone tries anyway, they get Access Denied, and the attempt is logged.
+
+00:10:35.067 --> 00:10:38.250
+At the bottom are the money limits for each role.
+
+00:10:38.300 --> 00:10:44.483
+The largest discount without a manager PIN. Zero means every discount needs a manager.
+
+00:10:44.533 --> 00:10:51.483
+The largest single order without a PIN. It catches mistakes like typing a hundred burgers instead of ten.
+
+00:10:51.533 --> 00:10:58.317
+The largest refund a manager can give before the owner has to approve it. Zero means no limit.
+
+00:10:58.367 --> 00:11:06.183
+And whether refunds are allowed. Cashiers can only be set to needs a manager, or blocked. They can never refund alone.
+
+00:11:06.233 --> 00:11:14.450
+Press Save permission changes. Each single change is written to the audit log, so you always know who changed what, and when.
+
+00:11:14.500 --> 00:11:21.083
+Under the table is the Boundary and Control Catalog. It explains every rule in plain words.
+
+00:11:21.133 --> 00:11:28.117
+For each rule you see why it exists, who holds it and the current limit, and when to bend it or hold firm.
+
+00:11:28.167 --> 00:11:36.450
+The third column reads your live settings, so it is always up to date. Use the search box or the area filter to find a rule.
+
+00:11:36.500 --> 00:11:42.583
+Managers see the same catalog in their own tab, so they understand where the limits are and why.
+
+00:11:42.633 --> 00:11:46.917
+Chapter 7. Your data and backups.
+
+00:11:46.967 --> 00:11:55.183
+Your data is kept on the server, not on any one device. If a register breaks, sign in on a new one and everything is there.
+
+00:11:55.233 --> 00:12:00.850
+You can still press Export backup to download a copy of everything, for your own records.
+
+00:12:00.900 --> 00:12:07.883
+Restoring a backup replaces all data, so only the vendor can do it. Ask the vendor if you ever need it.
+
+00:12:07.933 --> 00:12:13.383
+Add starter menu loads the sample burger menu, in case you skipped it at setup.
+
+00:12:13.433 --> 00:12:17.717
+Chapter 8. Menu and recipes.
+
+00:12:17.767 --> 00:12:23.850
+Open Menu and Recipes. This is the master menu, and it is shared by every store.
+
+00:12:23.900 --> 00:12:30.217
+Each row shows the price before VAT, the cost of the recipe, and the food cost percentage.
+
+00:12:30.267 --> 00:12:41.683
+The recipe column shows exactly what goes into one item. A cheeseburger is one bun, one patty, one cheese slice, pickles, onion, ketchup, mustard and a wrapper.
+
+00:12:41.733 --> 00:12:46.383
+Can make shows how many you could make right now with the stock in this store.
+
+00:12:46.433 --> 00:12:51.983
+Only the owner can change the menu, unless the owner gives a manager that permission.
+
+00:12:52.033 --> 00:12:59.750
+Press Edit to open an item. You can change the name, the category, the price, and the level at which it shows as low.
+
+00:12:59.800 --> 00:13:06.650
+The recipe is at the bottom. Each line is one ingredient and the amount used for one item sold.
+
+00:13:06.700 --> 00:13:13.017
+As you type, the recipe cost and the food cost percentage update, so you can set the right price.
+
+00:13:13.067 --> 00:13:17.550
+Every sale takes exactly these amounts out of stock, automatically.
+
+00:13:17.600 --> 00:13:25.983
+The cost at the moment of sale is saved on the order. So if a supplier raises prices later, your old reports do not change.
+
+00:13:26.033 --> 00:13:32.817
+Items with no recipe, like bottled water, are counted as whole items with their own stock number.
+
+00:13:32.867 --> 00:13:38.417
+Chapter 9. Ingredients, par levels and reordering.
+
+00:13:38.467 --> 00:13:45.783
+Open Ingredients and Receiving. As the owner, choose a store first. Managers always see their own store.
+
+00:13:45.833 --> 00:13:50.617
+The red number on the tab tells you how many ingredients are below par.
+
+00:13:50.667 --> 00:13:57.883
+Each row shows the unit cost, how much is on hand, and the par level: the minimum you always want to keep.
+
+00:13:57.933 --> 00:14:05.617
+Average per day comes from the last seven days of sales and waste. Days cover tells you how long the stock will last.
+
+00:14:05.667 --> 00:14:11.217
+When stock falls below par, the row turns orange and a suggested order appears.
+
+00:14:11.267 --> 00:14:20.517
+The suggested amount is the par level, plus daily use times the delivery lead time, minus what you have, rounded up to whole cases.
+
+00:14:20.567 --> 00:14:28.717
+Export order gives you a file to send to the supplier. Receive all suggested books the whole order into stock in one step.
+
+00:14:28.767 --> 00:14:36.350
+Managers can change par levels in this column. Raise them before a busy season, and lower them again afterwards.
+
+00:14:36.400 --> 00:14:41.183
+Chapter 10. Receiving deliveries and batches.
+
+00:14:41.233 --> 00:14:47.317
+When a delivery arrives, press Receive on the ingredient, or Receive delivery at the top.
+
+00:14:47.367 --> 00:14:53.250
+Enter the quantity you counted, and the supplier if you like. Always count before you receive.
+
+00:14:53.300 --> 00:15:00.350
+For fresh items such as patties, buns, cheese and lettuce, enter the supplier's lot number from the box.
+
+00:15:00.400 --> 00:15:06.883
+Then the expiry date. It starts at the normal shelf life, so check it against the label on the box.
+
+00:15:06.933 --> 00:15:12.283
+If you leave the lot number empty, the system makes one for you. Press Post receipt.
+
+00:15:12.333 --> 00:15:20.717
+Each delivery of a fresh item becomes a batch, also called a lot. The table lists them with the earliest expiry first.
+
+00:15:20.767 --> 00:15:29.650
+Sales always use the batch that expires first. This is called first in, first out. Expired batches are never used for sales.
+
+00:15:29.700 --> 00:15:35.717
+A batch turns amber when it expires within forty-eight hours, and red when it has expired.
+
+00:15:35.767 --> 00:15:40.017
+An expired batch has a button to log it as waste in one click.
+
+00:15:40.067 --> 00:15:50.683
+Managers can press Edit lot to correct a wrong lot number or date, or to write off a damaged case. A reason is always required, and the change is logged.
+
+00:15:50.733 --> 00:15:56.183
+Trace opens the full history of that lot. We will see it near the end of this video.
+
+00:15:56.233 --> 00:16:00.217
+Chapter 11. The time clock.
+
+00:16:00.267 --> 00:16:09.650
+Now let's work a shift on a store device. Each person signs in on this screen with their own four-digit PIN, using the keypad or the keyboard.
+
+00:16:09.700 --> 00:16:15.917
+Never share your PIN. Your PIN is your signature: everything you do is recorded under your name.
+
+00:16:15.967 --> 00:16:22.350
+Here is Noura, a cashier. She only sees three tabs: Time Clock, Point of Sale and Orders.
+
+00:16:22.400 --> 00:16:30.917
+She is not clocked in yet, so a red banner reminds her. Work done while clocked out is still recorded, and the manager can see it.
+
+00:16:30.967 --> 00:16:32.950
+She presses Clock in.
+
+00:16:33.000 --> 00:16:36.050
+The bar turns green and a timer starts.
+
+00:16:36.100 --> 00:16:41.583
+The Time Clock tab shows her punches for the last fourteen days and her total hours.
+
+00:16:41.633 --> 00:16:48.483
+Below is her My limits card. It tells her exactly what she can do on her own, and what needs a manager.
+
+00:16:48.533 --> 00:16:54.283
+If she forgets to clock out, only a manager can fix the punch, and the fix is logged.
+
+00:16:54.333 --> 00:16:59.283
+Chapter 12. Taking orders at the point of sale.
+
+00:16:59.333 --> 00:17:03.550
+This is the point of sale. Menu items are shown as tiles.
+
+00:17:03.600 --> 00:17:08.150
+Use the category buttons or the search box to find an item quickly.
+
+00:17:08.200 --> 00:17:12.950
+Each tile shows the price, and how many can be made from the stock in this store.
+
+00:17:13.000 --> 00:17:19.317
+Tap an item to add it to the order. Tap again, or use plus and minus, to change the amount.
+
+00:17:19.367 --> 00:17:24.717
+The order shows the subtotal, the fifteen percent VAT, and the total to pay.
+
+00:17:24.767 --> 00:17:28.950
+Choose the payment method: cash, card, Mada, or other.
+
+00:17:29.000 --> 00:17:33.450
+Under the order, she can see her own limits, so there are no surprises.
+
+00:17:33.500 --> 00:17:42.183
+Press Charge. The sale is saved, the ingredients are taken out of stock using the recipes, and the order goes to the kitchen screen.
+
+00:17:42.233 --> 00:17:49.783
+The receipt opens. It shows the store, the order number, who served the customer, the items, VAT and the total.
+
+00:17:49.833 --> 00:17:54.183
+Press Print to send it to the receipt printer, or Close to continue.
+
+00:17:54.233 --> 00:18:00.250
+When stock is getting low, a tile shows an orange Low badge. At zero it turns red.
+
+00:18:00.300 --> 00:18:08.217
+Even at zero, the sale is allowed, so the counter never stops. Maybe a delivery has arrived but not been entered yet.
+
+00:18:08.267 --> 00:18:15.183
+The order then shows which ingredient is short. The gap is found and explained at the End of Day count.
+
+00:18:15.233 --> 00:18:20.050
+In Strict Launch mode, selling a short item needs a manager PIN instead.
+
+00:18:20.100 --> 00:18:25.717
+If a cashier types a discount above her limit, the manager approval window opens.
+
+00:18:25.767 --> 00:18:33.317
+It says exactly why approval is needed. Here, a twelve percent discount is above Noura's ten percent limit.
+
+00:18:33.367 --> 00:18:40.883
+A manager from the same store types their PIN. Another cashier, or a manager from another store, is refused.
+
+00:18:40.933 --> 00:18:46.583
+A manager can only approve up to their own limit. Above that, the owner must approve.
+
+00:18:46.633 --> 00:18:51.517
+The same window opens for orders above the order limit, and for refunds.
+
+00:18:51.567 --> 00:18:56.683
+The approval is saved on the order and in the audit log, with the manager's name.
+
+00:18:56.733 --> 00:19:00.017
+The Clear button empties an order before payment.
+
+00:19:00.067 --> 00:19:08.583
+Every clear is logged with what was in the order, because ringing an item, taking the cash and clearing the order is a common way to steal.
+
+00:19:08.633 --> 00:19:13.617
+Chapter 13. Orders, receipts and refunds.
+
+00:19:13.667 --> 00:19:17.617
+The Orders tab lists every sale in this store, newest first.
+
+00:19:17.667 --> 00:19:22.250
+Search by order number, item or staff name, and filter by date.
+
+00:19:22.300 --> 00:19:28.183
+Each row shows the items, the payment, VAT and total, and who served the customer.
+
+00:19:28.233 --> 00:19:33.250
+If a discount was approved, the manager's name is shown under the cashier's name.
+
+00:19:33.300 --> 00:19:35.517
+Receipt reprints any order.
+
+00:19:35.567 --> 00:19:45.783
+Refund or void reverses a paid order. The money comes off the sales, and the ingredients go back into stock, into the same batches they came from.
+
+00:19:45.833 --> 00:19:52.017
+The lock on the button means a manager PIN is needed. Cashiers can never refund on their own.
+
+00:19:52.067 --> 00:19:56.350
+Chapter 14. The kitchen screen.
+
+00:19:56.400 --> 00:20:05.917
+Kitchen staff sign in with their own PIN. Omar sees only Time Clock, Kitchen, Waste and Receiving, and never any prices or costs.
+
+00:20:05.967 --> 00:20:11.683
+Expiry alerts are shown at the top, so the kitchen sees old batches before using them.
+
+00:20:11.733 --> 00:20:19.717
+New orders appear as cards a few seconds after the cashier presses Charge, even though the kitchen screen is a different device.
+
+00:20:19.767 --> 00:20:25.483
+Each card shows the items and the exact amounts to prepare, taken from the recipes.
+
+00:20:25.533 --> 00:20:30.717
+The timer on each card turns orange after five minutes and red after ten.
+
+00:20:30.767 --> 00:20:36.417
+Press Ready when the order is done. It moves to Recently completed, with the ticket time.
+
+00:20:36.467 --> 00:20:40.250
+The screen refreshes by itself every thirty seconds.
+
+00:20:40.300 --> 00:20:44.350
+Chapter 15. Logging waste.
+
+00:20:44.400 --> 00:20:49.517
+Every dropped, spoiled or expired item must be logged in the Waste tab.
+
+00:20:49.567 --> 00:20:55.417
+Choose what was wasted: a menu item, a raw ingredient, or one specific batch.
+
+00:20:55.467 --> 00:21:02.583
+Pick the item and the amount, then the reason: spoiled, expired, dropped, overproduction, remake, or other.
+
+00:21:02.633 --> 00:21:09.283
+Press Log waste. The stock goes down, and the cost goes to the Waste line of the profit report.
+
+00:21:09.333 --> 00:21:15.250
+Waste that is not logged looks like theft at the count. Logging it explains where the stock went.
+
+00:21:15.300 --> 00:21:22.617
+Managers see the cost of each entry, and waste as a percentage of sales. Above two percent it turns red.
+
+00:21:22.667 --> 00:21:29.217
+Each entry shows who logged it. Only managers can void an entry that was logged by mistake.
+
+00:21:29.267 --> 00:21:33.650
+Chapter 16. The End of Day count.
+
+00:21:33.700 --> 00:21:37.250
+At closing, the manager does the End of Day count.
+
+00:21:37.300 --> 00:21:45.383
+For each ingredient you see what sales used, what was wasted, what was received, and the book stock: what should be on the shelf.
+
+00:21:45.433 --> 00:21:51.750
+Count what is really there and type it in the Physical box. Leave items you did not count empty.
+
+00:21:51.800 --> 00:21:58.950
+The difference appears straight away. A red row means the difference is more than one and a half percent of what was used.
+
+00:21:59.000 --> 00:22:07.750
+At the top, stat variance is the value of the shortage as a percentage of net sales. This is the number area managers watch.
+
+00:22:07.800 --> 00:22:15.817
+Copy book to blank boxes saves typing: it fills every empty box with the book figure, so you only change what differs.
+
+00:22:15.867 --> 00:22:26.017
+Press Post count. Book stock is set to your count, the batches are adjusted, and any shortage goes to the Inventory variance line of the profit report.
+
+00:22:26.067 --> 00:22:32.750
+Never change a count to make the numbers look good. Find out the reason for every red line the same day.
+
+00:22:32.800 --> 00:22:37.450
+Chapter 17. Timecards and labor.
+
+00:22:37.500 --> 00:22:41.317
+Managers see everyone's hours in the Timecards tab.
+
+00:22:41.367 --> 00:22:49.750
+At the top: who is on the clock now, hours worked, labor cost, and labor as a percentage of sales compared with the target.
+
+00:22:49.800 --> 00:22:57.383
+The On the clock table shows everyone working right now. If someone forgot to clock out, press Clock out next to their name.
+
+00:22:57.433 --> 00:23:06.250
+Edit fixes a wrong punch. Add missed punch adds a shift that was never recorded. Both need a written reason, and both are logged.
+
+00:23:06.300 --> 00:23:11.050
+Edited punches carry a tag, so nobody can quietly change hours.
+
+00:23:11.100 --> 00:23:15.883
+Chapter 18. The profit and loss report.
+
+00:23:15.933 --> 00:23:19.417
+The Store P&L shows whether the store made money.
+
+00:23:19.467 --> 00:23:27.217
+It starts with gross sales including VAT. The VAT is taken off to give net sales, the store's real income.
+
+00:23:27.267 --> 00:23:34.750
+Then food and paper cost: the recipe cost of everything sold, logged waste, and shortages found at counts.
+
+00:23:34.800 --> 00:23:37.850
+Gross profit is what is left after food.
+
+00:23:37.900 --> 00:23:44.617
+Then operating costs: real labor from the time clock, royalty, advertising fund, and rent.
+
+00:23:44.667 --> 00:23:50.017
+The bottom line is net operating income: the profit of the store for the period.
+
+00:23:50.067 --> 00:23:56.283
+Amber or red numbers, and the Control messages at the top, tell you what needs attention.
+
+00:23:56.333 --> 00:24:03.483
+On the right are the key ratios: food cost, waste, variance, labor, prime cost and profit margin.
+
+00:24:03.533 --> 00:24:13.150
+Choose the period at the top: today, yesterday, seven, fourteen or thirty days, this month, or your own dates. Export and Print are next to it.
+
+00:24:13.200 --> 00:24:18.217
+The owner can choose All Branches. The statement then adds up every store.
+
+00:24:18.267 --> 00:24:26.783
+The branch comparison puts the stores side by side, so you can see at once which store has high waste, high labor or low profit.
+
+00:24:26.833 --> 00:24:30.817
+Chapter 19. Reports.
+
+00:24:30.867 --> 00:24:39.050
+Reports shows sales for the last seven to ninety days: today's sales, revenue, average ticket, margin and VAT.
+
+00:24:39.100 --> 00:24:41.650
+The chart shows sales for each day.
+
+00:24:41.700 --> 00:24:46.817
+Further down are payment methods, top products, and sales by staff member.
+
+00:24:46.867 --> 00:24:50.650
+Chapter 20. Batch trace.
+
+00:24:50.700 --> 00:24:57.783
+Batch Trace is for food safety. If a supplier announces a recall, type all or part of the lot number.
+
+00:24:57.833 --> 00:25:04.083
+You see which store received it, when and from whom, and how much was used, wasted, and is left.
+
+00:25:04.133 --> 00:25:09.483
+The table below lists every movement day by day, with the order numbers it went into.
+
+00:25:09.533 --> 00:25:13.750
+Chapter 21. The audit log.
+
+00:25:13.800 --> 00:25:23.817
+The Audit Log records every important action: sales, refunds, approvals, waste, deliveries, counts, punch fixes, and every permission change.
+
+00:25:23.867 --> 00:25:28.783
+Each line shows the time, the store, the person, their role, and what they did.
+
+00:25:28.833 --> 00:25:35.383
+Filter by action, for example refunds, overrides or access denied, or search for a name.
+
+00:25:35.433 --> 00:25:45.583
+Entries are written and chained together on the server. Nobody can edit or delete them, not from any device. Verify integrity checks the whole chain.
+
+00:25:45.633 --> 00:25:53.650
+Managers see their own store's entries. Review overrides, voids, refunds and access denied entries every week.
+
+00:25:53.700 --> 00:25:58.450
+Chapter 22. My Authority and Limits.
+
+00:25:58.500 --> 00:26:02.050
+Managers have a tab called My Authority and Limits.
+
+00:26:02.100 --> 00:26:07.117
+It lists what they can approve and up to what amount, and what they can do in their store.
+
+00:26:07.167 --> 00:26:14.250
+And what must go to the owner: recipes, costs, wage rates, other stores, and anything above their limits.
+
+00:26:14.300 --> 00:26:23.150
+The team table shows each person's limits, who has special settings, and who needs a manager PIN for what. Check it before the shift starts.
+
+00:26:23.200 --> 00:26:29.583
+Below it is the same control catalog, read only, so managers understand every rule.
+
+00:26:29.633 --> 00:26:33.717
+Chapter 23. The license.
+
+00:26:33.767 --> 00:26:38.317
+Each restaurant has a license with an end date and a number of stores.
+
+00:26:38.367 --> 00:26:46.450
+Seven days before the end date, the owner and the managers see a yellow banner. It is time to contact the vendor and renew.
+
+00:26:46.500 --> 00:26:54.650
+If the license ends, or the vendor suspends it, every device turns read-only within seconds. The banner turns red.
+
+00:26:54.700 --> 00:27:03.250
+In read-only mode nobody can take orders, give refunds, change stock, settings or staff. The server refuses it too.
+
+00:27:03.300 --> 00:27:12.717
+Reports, CSV exports, backups and the time clock still work, so nothing is lost. As soon as the vendor renews, everything works again.
+
+00:27:12.767 --> 00:27:16.917
+Chapter 24. For the vendor.
+
+00:27:16.967 --> 00:27:23.917
+This chapter is for the vendor. The vendor signs in with their own e-mail and lands on the Clients page.
+
+00:27:23.967 --> 00:27:32.183
+Every restaurant is one row: its plan, stores used out of the limit, staff, orders in the last week, end date, and status.
+
+00:27:32.233 --> 00:27:38.917
+Renew adds one year. Suspend makes that restaurant read-only at once. Reactivate undoes it.
+
+00:27:38.967 --> 00:27:48.883
+To sell to a new restaurant, fill in New client: the name, the owner's e-mail, the plan, the number of stores, the end date, the currency and VAT.
+
+00:27:48.933 --> 00:27:56.850
+Press Create client and invite owner. The owner then creates a login with that e-mail and sees the first-time setup.
+
+00:27:56.900 --> 00:28:04.983
+Press Open on a client to go inside it. No PIN is needed. The purple moderator bar shows that the vendor is inside.
+
+00:28:05.033 --> 00:28:14.717
+The Vendor Console tab holds the license: client name, license key, plan, number of stores, end date, and status. Press Save license.
+
+00:28:14.767 --> 00:28:24.383
+White-label branding sets the name, the header text, the currency and the VAT rate for this restaurant. Their devices update within seconds.
+
+00:28:24.433 --> 00:28:32.750
+Logins shows every device and owner login, and lets the vendor add or remove them, for example when the owner is locked out.
+
+00:28:32.800 --> 00:28:44.283
+Load demo data fills an empty restaurant with sample stores, staff and two weeks of sales, for a sales demo. Demo Mode shows one-click staff buttons on the PIN screen.
+
+00:28:44.333 --> 00:28:55.917
+Clean Client Deployment removes all demo or test sales, staff and stores in one step, and keeps the menu, costs, permissions, license and branding. You must type WIPE.
+
+00:28:55.967 --> 00:29:08.250
+Export encrypted snapshot saves the whole restaurant in one file locked with a passphrase. Import brings back a snapshot, or a backup from the old offline version, with all PINs.
+
+00:29:08.300 --> 00:29:18.717
+View as client role shows exactly what an owner, manager, cashier or kitchen person sees, in any store, without their PIN. Use it to help on the phone.
+
+00:29:18.767 --> 00:29:28.150
+Everything the vendor does is in the restaurant's audit log, marked csb-builds. Back to vendor returns, and All clients goes back to the list.
+
+00:29:28.200 --> 00:29:32.683
+Chapter 25. Common questions.
+
+00:29:32.733 --> 00:29:45.150
+A cashier sees Access Denied. The action is not allowed for their role or their account. A manager can do it, or the owner can change the permission. The attempt is in the audit log.
+
+00:29:45.200 --> 00:29:57.583
+A manager's PIN is refused in the approval window. The manager must belong to the same store, have approval rights, and a limit high enough for the request. Otherwise, ask the owner.
+
+00:29:57.633 --> 00:30:09.383
+An ingredient shows negative stock. More was sold or wasted than was received. Usually a delivery was not entered. Receive it, then post a count to correct the book stock.
+
+00:30:09.433 --> 00:30:20.083
+A menu item shows zero, but it is on the shelf. The delivery was not entered. Sell it anyway, then receive the delivery, or correct it at the End of Day count.
+
+00:30:20.133 --> 00:30:28.883
+Someone forgot to clock out. A manager opens Timecards and presses Clock out, or edits the punch with the real time and a reason.
+
+00:30:28.933 --> 00:30:36.583
+A staff member forgot their PIN. The owner opens Settings, then User accounts, presses Edit, and types a new PIN.
+
+00:30:36.633 --> 00:30:43.150
+The owner forgot their PIN. Call the vendor. The vendor opens your restaurant and sets a new owner PIN.
+
+00:30:43.200 --> 00:30:52.083
+A supplier delivered with the wrong date on the label. A manager presses Edit lot on that batch, corrects the date, and writes the reason.
+
+00:30:52.133 --> 00:31:03.850
+The variance is red. Recount the item first. Then look for waste that was not logged, deliveries that were not received, and portion sizes. Never change the count to hide it.
+
+00:31:03.900 --> 00:31:15.050
+Labor is red on the P&L. There are more staff hours than the sales need. Send people home early on quiet shifts, and plan extra staff only for known rushes.
+
+00:31:15.100 --> 00:31:26.583
+We have a big catering order. In Standard mode, orders above five hundred riyals need a manager PIN. That is expected: the manager confirms the order and approves it.
+
+00:31:26.633 --> 00:31:37.550
+We are opening a new store. The owner adds the branch, adds its staff, sets par levels, receives the first deliveries, and uses Strict Launch mode for the first weeks.
+
+00:31:37.600 --> 00:31:47.583
+We have a new register or a new computer. The owner adds a login for it in Settings, then you sign in on the new device. All data is already there.
+
+00:31:47.633 --> 00:32:00.883
+The internet is down. Keep selling. The red dot shows the waiting changes, and they are sent when the connection returns. Staff who are signed in can keep working, but changing user needs the internet.
+
+00:32:00.933 --> 00:32:09.283
+The red banner says read-only. The license has ended or was suspended. Reports still work. Contact the vendor to renew.
+
+00:32:09.333 --> 00:32:13.717
+Chapter 26. A day in the store.
+
+00:32:13.767 --> 00:32:16.583
+To finish, here is the daily routine.
+
+00:32:16.633 --> 00:32:25.783
+Opening: everyone clocks in with their own PIN. Check the expiry alerts. Receive deliveries with their lot numbers and expiry dates.
+
+00:32:25.833 --> 00:32:35.183
+During service: take orders, approve overrides only when you have seen the reason, log every piece of waste, and press Ready on the kitchen screen.
+
+00:32:35.233 --> 00:32:41.717
+Closing: do the End of Day count, clock out anyone still on the clock, and look at the profit report.
+
+00:32:41.767 --> 00:32:48.017
+Every week: review the audit log, check the par levels, and export a backup for your own records.
+
+00:32:48.067 --> 00:32:54.217
+That is the whole system. Come back to any chapter whenever you need it. Thank you for watching.
