@@ -1,0 +1,172 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:03.159 line:82%,end
+CSB ERP · POS — start to finish
+
+00:00:04.917 --> 00:00:13.507 line:82%,end
+Welcome to CSB ERP. This walkthrough takes a new restaurant owner from creating an account to running the store every day.
+
+00:00:14.017 --> 00:00:23.397 line:82%,end
+There are six parts: the free demo, installing the app, daily sales and the kitchen, the menu and reports, your own ordering page, and choosing a plan.
+
+00:00:23.917 --> 00:00:27.452 line:82%,end
+Part 1. Creating an account and starting the free demo.
+
+00:00:29.217 --> 00:00:37.765 line:82%,end
+Open the CSB ERP link, or press Start free demo on the CSB Builds website. Choose Create restaurant account.
+
+00:00:38.283 --> 00:00:45.637 line:82%,end
+Type the restaurant name, your e-mail and a password. This e-mail and password are the store login for your devices.
+
+00:00:46.150 --> 00:00:49.642 line:82%,end
+Your free demo starts straight away. No card is needed.
+
+00:00:50.150 --> 00:00:55.882 line:82%,end
+Next, type the owner's name and choose a six-digit owner PIN. Write it down and keep it safe.
+
+00:00:56.383 --> 00:01:05.998 line:82%,end
+The first branch is ready as 0001. Start with the sample menu to try everything at once, or with a blank store for your real menu.
+
+00:01:06.517 --> 00:01:11.630 line:82%,end
+You are signed in as the owner. The tabs at the top open every part of the system.
+
+00:01:12.150 --> 00:01:17.413 line:82%,end
+The blue badge shows how many demo days are left. Press it any time to choose a plan.
+
+00:01:17.917 --> 00:01:21.431 line:82%,end
+Part 2. Installing CSB POS as an app.
+
+00:01:23.183 --> 00:01:32.713 line:82%,end
+Install CSB POS on each register or tablet. It gets its own icon and opens full screen, without the browser's address bar.
+
+00:01:33.217 --> 00:01:42.213 line:82%,end
+On Android or Windows, open the link in Chrome and press Install as an app at the bottom of the PIN screen, or Install app in Chrome's menu.
+
+00:01:42.717 --> 00:01:47.531 line:82%,end
+On an iPad, open the link in Safari, tap Share, then Add to Home Screen.
+
+00:01:48.050 --> 00:01:53.953 line:82%,end
+Each device signs in once with the store login. After that, staff only use their own PIN.
+
+00:01:54.483 --> 00:02:02.711 line:82%,end
+If the app is opened with no internet, it shows this screen instead of an error, and opens again by itself when the connection is back.
+
+00:02:03.217 --> 00:02:06.539 line:82%,end
+Part 3. Daily operations at the point of sale.
+
+00:02:08.317 --> 00:02:14.305 line:82%,end
+Every staff member has their own six-digit PIN. The cashier taps it on the keypad to sign in.
+
+00:02:14.817 --> 00:02:20.143 line:82%,end
+She presses Clock in to start her shift. The bar turns green and the time clock starts.
+
+00:02:20.650 --> 00:02:25.785 line:82%,end
+Before the first sale, she counts the opening cash in the drawer and opens the register.
+
+00:02:26.317 --> 00:02:34.929 line:82%,end
+Tap items to build the order. Combo meals ask for their choices, and the total with fifteen percent VAT updates straight away.
+
+00:02:35.450 --> 00:02:40.563 line:82%,end
+Tap how the customer pays: cash, card, mada or split, then press Charge.
+
+00:02:41.083 --> 00:02:47.221 line:82%,end
+For a split payment, type the cash part. The rest goes on the card, and both are printed on the receipt.
+
+00:02:47.750 --> 00:02:52.373 line:82%,end
+Every receipt is a simplified tax invoice with the ZATCA QR code.
+
+00:02:52.883 --> 00:03:01.410 line:82%,end
+A few seconds later the order appears on the kitchen screen as a large ticket. The timer turns amber after five minutes and red after ten.
+
+00:03:01.917 --> 00:03:03.787 line:82%,end
+The cook presses Start preparing.
+
+00:03:04.317 --> 00:03:08.257 line:82%,end
+Then Mark ready when the food is done, and Bump when it is handed over.
+
+00:03:08.783 --> 00:03:16.201 line:82%,end
+If the internet drops, keep selling. Sales are saved on the register and sent by themselves when the connection is back.
+
+00:03:16.717 --> 00:03:23.025 line:82%,end
+Keep each register signed in during an outage, and never close the app until the dot turns green again.
+
+00:03:23.550 --> 00:03:27.448 line:82%,end
+Part 4. Menu, recipes, inventory and reports.
+
+00:03:29.217 --> 00:03:34.671 line:82%,end
+Menu and Recipes holds every item with its price, its recipe and its food cost.
+
+00:03:35.183 --> 00:03:42.835 line:82%,end
+Each recipe lists the ingredients and amounts. Every sale takes exactly those amounts out of stock, oldest batch first.
+
+00:03:43.350 --> 00:03:49.679 line:82%,end
+Ingredients and Receiving shows what is on hand and what is below its par level, so you know what to order.
+
+00:03:50.183 --> 00:03:57.174 line:82%,end
+When a delivery arrives, receive it with the quantity, the cost, and the batch number and expiry date for fresh food.
+
+00:03:57.683 --> 00:04:03.863 line:82%,end
+At closing, the End of Day count compares what should be there with what is really there, and shows any loss.
+
+00:04:04.383 --> 00:04:11.545 line:82%,end
+The Store P&L shows sales, VAT, food cost, waste and labor, so you see whether the store made money.
+
+00:04:12.050 --> 00:04:17.291 line:82%,end
+Reports gives every number for any period, and warns you when a register closed short.
+
+00:04:17.817 --> 00:04:24.274 line:82%,end
+Batch Trace finds every batch number from delivery to the orders that used it, for food safety and recalls.
+
+00:04:24.783 --> 00:04:28.852 line:82%,end
+Part 5. Storefront Designer and QR customer ordering.
+
+00:04:30.617 --> 00:04:38.738 line:82%,end
+In Self-Service, choose how customers order: a kiosk in the store, a QR code on each table, or an online pickup link.
+
+00:04:39.250 --> 00:04:43.659 line:82%,end
+Print the table QR codes, six on a page, in Arabic and English.
+
+00:04:44.183 --> 00:04:52.198 line:82%,end
+Storefront Designer makes the ordering page look like your brand: logo, cover photo, colours and fonts, with a live preview.
+
+00:04:52.717 --> 00:04:56.955 line:82%,end
+Feature your best sellers, and add descriptions, calories and allergens.
+
+00:04:57.483 --> 00:05:00.058 line:82%,end
+This is the finished page on a customer's phone.
+
+00:05:00.583 --> 00:05:05.505 line:82%,end
+Customers pick their combo choices, add items to the cart and place the order.
+
+00:05:06.017 --> 00:05:10.597 line:82%,end
+They choose how they will pay. Payment is taken at your counter, as usual.
+
+00:05:11.117 --> 00:05:16.422 line:82%,end
+The order waits on the till until the cashier takes the payment. Then it goes to the kitchen.
+
+00:05:16.950 --> 00:05:20.528 line:82%,end
+Part 6. Choosing a plan, and when the free demo ends.
+
+00:05:22.283 --> 00:05:26.095 line:82%,end
+Choose a plan any time in Settings, under Subscription and Billing.
+
+00:05:26.617 --> 00:05:40.370 line:82%,end
+There are three plans: SAR 99 a month, SAR 699 a year, or SAR 1,999 once for a lifetime license. Prices include VAT and are per active store.
+
+00:05:40.883 --> 00:05:48.813 line:82%,end
+The yearly plan saves about forty percent. The lifetime license pays for itself in under two years and never needs renewing.
+
+00:05:49.317 --> 00:05:57.758 line:82%,end
+When the free demo ends without a plan, every device locks within seconds. Staff see this message and can only use the Time Clock.
+
+00:05:58.283 --> 00:06:05.957 line:82%,end
+The owner is taken straight to Settings, with this message in English and Arabic. Your data is safe; nothing is deleted.
+
+00:06:06.483 --> 00:06:14.178 line:82%,end
+Press a plan and pay with mada, Apple Pay or a credit card through Moyasar. Card details go straight to Moyasar.
+
+00:06:14.683 --> 00:06:26.815 line:82%,end
+As soon as the payment is confirmed, every screen unlocks on every device. Here the owner chose the lifetime license, so there is nothing more to pay, and the payment is listed in the history.
+
+00:06:27.317 --> 00:06:33.646 line:82%,end
+That's it. Your restaurant is ready. For help, use the Support Center on the CSB Builds website.
